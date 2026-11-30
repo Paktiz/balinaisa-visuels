@@ -8,6 +8,6 @@ simulateur IA de lead-gen (référence produit envoyée au générateur d'image)
   dans un seul fichier), ce qui garantit les deux angles au générateur sans alourdir le payload.
 - Images compressées (~100 Ko en moyenne), fond neutre.
 
-Servi via jsDelivr : `https://cdn.jsdelivr.net/gh/charlusminus/balinaisa-visuels@main/products/<id>.jpg`
+Servi via jsDelivr : `https://cdn.jsdelivr.net/gh/Paktiz/balinaisa-visuels@main/products/<id>.jpg`
 
 Source de vérité du catalogue (ids, prix, descriptifs) : dépôt privé `balinaisa-assets` (`n8n/catalogue-node.js`).
